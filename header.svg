@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">Sascha Tandel — Staff Software Engineer (Berlin)</title>
+  <desc id="desc">Berlin transit inspired engineering network banner: Developer Experience, Platform Engineering, AI Infrastructure, Enterprise Identity, and Open Source.</desc>
+
+  <!-- Outer Enamel Frame (works cleanly on both GitHub light and dark themes) -->
+  <rect x="2" y="2" width="1196" height="226" rx="4" fill="#F7F7F3" stroke="#1A1D21" stroke-width="3" />
+
+  <!-- Top Berlin Station Header Strip -->
+  <rect x="3" y="3" width="1194" height="44" fill="#1A1D21" />
+  <rect x="3" y="47" width="1194" height="5" fill="#E8B900" />
+
+  <!-- Station Mark -->
+  <rect x="24" y="11" width="28" height="28" rx="3" fill="#1B5DA8" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" />
+  <text x="38" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">S</text>
+  <text x="64" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">sastan.dev</text>
+  <text x="1174" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#D8DCE0">BERLIN · SOFTWARE SINCE 2001</text>
+
+  <!-- Left Typography Block -->
+  <text x="32" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#1A1D21">Sascha Tandel</text>
+  <text x="32" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1B5DA8">Staff Software Engineer</text>
+  <text x="32" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#4D535B">Developer Experience · Platform Engineering · AI Infrastructure</text>
+
+  <!-- Line Legend Pills -->
+  <g transform="translate(32, 178)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="0" y="0" width="46" height="22" rx="3" fill="#E8B900" />
+    <text x="23" y="15" text-anchor="middle" fill="#1A1D21">L3 DX</text>
+
+    <rect x="54" y="0" width="82" height="22" rx="3" fill="#6C4C9B" />
+    <text x="95" y="15" text-anchor="middle" fill="#FFFFFF">L4 Platform</text>
+
+    <rect x="144" y="0" width="80" height="22" rx="3" fill="#D63E20" />
+    <text x="184" y="15" text-anchor="middle" fill="#FFFFFF">L5 AI Infra</text>
+
+    <rect x="232" y="0" width="56" height="22" rx="3" fill="#1B5DA8" />
+    <text x="260" y="15" text-anchor="middle" fill="#FFFFFF">L1 IAM</text>
+
+    <rect x="296" y="0" width="56" height="22" rx="3" fill="#008E80" />
+    <text x="324" y="15" text-anchor="middle" fill="#FFFFFF">L2 OSS</text>
+  </g>
+
+  <!-- Right Minimal Berlin Transit Schematic -->
+  <g transform="translate(650, 68)">
+    <!-- Subtle inner zone plate -->
+    <rect x="0" y="0" width="518" height="140" rx="4" fill="#FCFBF8" stroke="#C5C4BB" stroke-width="1.5" />
+
+    <!-- Ringbahn S41 Loop -->
+    <path d="M 140 24 L 354 24 L 388 56 L 388 82 L 354 114 L 140 114 L 106 82 L 106 56 Z" fill="none" stroke="#9B5630" stroke-width="4.5" stroke-linejoin="round" opacity="0.85" />
+
+    <!-- L1 Enterprise IAM (East-West Stadtbahn) -->
+    <path d="M 28 69 L 490 69" fill="none" stroke="#1B5DA8" stroke-width="5.5" stroke-linecap="round" />
+
+    <!-- L2 Open Source (North-East branch) -->
+    <path d="M 248 24 L 418 24 L 456 60 L 490 60" fill="none" stroke="#008E80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- L3 Developer Experience (NW to N-S to SE) -->
+    <path d="M 106 61 L 148 24 L 248 24 L 248 114 L 420 114 L 468 69" fill="none" stroke="#E8B900" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- L4 Platform & CI/CD -->
+    <path d="M 176 76 L 241 76 L 241 107 L 348 107 L 382 76" fill="none" stroke="#6C4C9B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- L5 AI Infrastructure -->
+    <path d="M 248 114 L 420 114 L 420 86 L 388 69" fill="none" stroke="#D63E20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Interchange Stations -->
+    <circle cx="28" cy="69" r="5.5" fill="#FFFFFF" stroke="#1A1D21" stroke-width="2.5" />
+    <circle cx="106" cy="69" r="7" fill="#FFFFFF" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="248" cy="69" r="8" fill="#FFFFFF" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="248" cy="24" r="7" fill="#FFFFFF" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="388" cy="69" r="7" fill="#FFFFFF" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="490" cy="69" r="6" fill="#FFFFFF" stroke="#1A1D21" stroke-width="2.5" />
+    <circle cx="248" cy="114" r="7" fill="#FFFFFF" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="420" cy="114" r="8" fill="#D63E20" stroke="#1A1D21" stroke-width="3" />
+    <circle cx="420" cy="114" r="3" fill="#FFFFFF" />
+
+    <!-- Crisp Minimal Station Labels -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#1A1D21">
+      <text x="28" y="89" text-anchor="middle" fill="#4D535B">2001</text>
+      <text x="248" y="13" text-anchor="middle">Twind (20–23)</text>
+      <text x="422" y="13" text-anchor="middle" fill="#008E80">OSS</text>
+      <text x="200" y="58" text-anchor="middle">IAM Suite</text>
+      <text x="248" y="134" text-anchor="middle">DX &amp; Platform</text>
+      <text x="420" y="134" text-anchor="middle" fill="#D63E20">AI Infra</text>
+      <text x="490" y="89" text-anchor="middle" fill="#1B5DA8">Flow</text>
+    </g>
+  </g>
+</svg>

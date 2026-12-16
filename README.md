@@ -8,9 +8,9 @@ I build tools and platforms that make developers and AI agents more effective. M
 
 ### Current focus
 
-- **Developer experience & platform engineering:** Designing low-friction developer interfaces, typed SDK boundaries, reproducible container delivery (rootless Buildah, Kubernetes GitOps), and shared repository conventions across TypeScript, Rust, and Java 25.
-- **AI-native engineering infrastructure:** Building internal workflows where people define intent, make decisions, and own outcomes while agents coordinate and execute work in isolated environments — backed by local Rust/Tantivy context retrieval, MCP tool interfaces, independent cross-provider reviews, and structured approval surfaces.
-- **Enterprise identity systems:** Architectural ownership across long-lived IAM products in nine regulated industries, including **Identity Flow** (event-sourced TypeScript/Bun workflow engine with MIT-licensed developer SDKs) and **Identity Scribe** (bi-temporal audit engine in Java 25, Helidon 4, and GraalVM Native Image serving GraphQL and MCP).
+- **Developer experience & platform engineering:** Designing low-friction developer interfaces, typed SDK boundaries, reproducible container delivery (rootless Buildah, Kubernetes GitOps), and shared repository conventions across TypeScript, Rust, and Java.
+- **AI-native engineering infrastructure:** Building internal workflows where people define intent, make decisions, and own outcomes while agents coordinate and execute work in isolated environments — backed by structured local context retrieval, MCP tool interfaces, independent cross-provider reviews, and clear human approval surfaces.
+- **Enterprise identity systems:** Architectural ownership across long-lived IAM platforms in nine regulated industries, including Kenoxa's documented suite ([IdentityHub](https://docs.identity-hub.io), Karma, SELMA) alongside event-sourced IAM workflows and bi-temporal audit architectures.
 
 A guiding principle across these systems is **reducing the number of things engineers have to remember** by turning recurring constraints into mechanical platform guarantees rather than prose checklists.
 
@@ -28,8 +28,8 @@ A guiding principle across these systems is **reducing the number of things engi
 
 - [Designing an AI-Native Software Engineering Platform](https://sastan.dev/work/agentic-engineering) — multi-provider coordination, MCP interfaces, cross-provider reviews, and human decision surfaces
 - [Architecture Lessons from Twind](https://sastan.dev/work/twind-and-oss) — compiler design, deterministic CSSOM precedence, editor tooling, and stepping back from public tooling
-- [Identity Flow — Event-Sourced Workflow Engine & Public SDKs](https://sastan.dev/work/identity-flow) — code-first IAM workflows and clean runtime/SDK boundaries
-- [Identity Scribe — Native Java 25 Bi-Temporal Audit Engine](https://sastan.dev/work/identity-scribe) — GraalVM Native Image, PostgreSQL projections, GraphQL, and MCP
+- [Event-Sourced Workflow Platforms & Developer SDK Boundaries](https://sastan.dev/work/event-sourced-workflows) — code-first IAM workflows and clean runtime/SDK boundaries
+- [Bi-Temporal Identity Audit & Point-in-Time Reconstruction](https://sastan.dev/work/bitemporal-audit-architecture) — temporal SQL projections, GraphQL, and MCP query interfaces
 - [Building Developer Tools Teams Actually Adopt](https://sastan.dev/work/dx-build-toolchains) — low-ceremony defaults, bundlers, and the cost of internal platform complexity
 
 ---

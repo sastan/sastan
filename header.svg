@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="title desc">
-  <title id="title">Sascha Tandel — Staff Software Engineer (Berlin)</title>
+  <title id="title">Sascha Tandel — Principal Engineer (Berlin)</title>
   <desc id="desc">Berlin transit inspired engineering network banner: Developer Experience, Platform Engineering, AI Infrastructure, Enterprise Identity, and Open Source.</desc>
 
   <!-- Outer Enamel Frame (works cleanly on both GitHub light and dark themes) -->
@@ -17,7 +17,7 @@
 
   <!-- Left Typography Block -->
   <text x="32" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#1A1D21">Sascha Tandel</text>
-  <text x="32" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1B5DA8">Staff Software Engineer</text>
+  <text x="32" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1B5DA8">Principal Engineer</text>
   <text x="32" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#4D535B">Developer Experience · Platform Engineering · AI Infrastructure</text>
 
   <!-- Line Legend Pills -->
